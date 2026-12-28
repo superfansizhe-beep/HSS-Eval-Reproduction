@@ -1,0 +1,16 @@
+.DS_Store
+.env*
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+.pio/
+sim/work/
+sim/test_runner
+sim/sim_bridge
+results/
+.imgcache/
+.vidcache/
+数据集/
+.streamlit/secrets.toml
